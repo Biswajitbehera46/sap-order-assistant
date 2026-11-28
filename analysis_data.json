@@ -1,0 +1,514 @@
+{
+ "monthly": [
+  {
+   "month": "2018-01",
+   "train": 13413,
+   "test": 0
+  },
+  {
+   "month": "2018-02",
+   "train": 12960,
+   "test": 0
+  },
+  {
+   "month": "2018-03",
+   "train": 14115,
+   "test": 0
+  },
+  {
+   "month": "2018-04",
+   "train": 14296,
+   "test": 0
+  },
+  {
+   "month": "2018-05",
+   "train": 15465,
+   "test": 0
+  },
+  {
+   "month": "2018-06",
+   "train": 14720,
+   "test": 0
+  },
+  {
+   "month": "2018-07",
+   "train": 13847,
+   "test": 0
+  },
+  {
+   "month": "2018-08",
+   "train": 13829,
+   "test": 0
+  },
+  {
+   "month": "2018-09",
+   "train": 12308,
+   "test": 0
+  },
+  {
+   "month": "2018-10",
+   "train": 14121,
+   "test": 0
+  },
+  {
+   "month": "2018-11",
+   "train": 13753,
+   "test": 0
+  },
+  {
+   "month": "2018-12",
+   "train": 9330,
+   "test": 0
+  },
+  {
+   "month": "2019-01",
+   "train": 13468,
+   "test": 0
+  },
+  {
+   "month": "2019-02",
+   "train": 13391,
+   "test": 0
+  },
+  {
+   "month": "2019-03",
+   "train": 14610,
+   "test": 0
+  },
+  {
+   "month": "2019-04",
+   "train": 14795,
+   "test": 0
+  },
+  {
+   "month": "2019-05",
+   "train": 15123,
+   "test": 0
+  },
+  {
+   "month": "2019-06",
+   "train": 13059,
+   "test": 0
+  },
+  {
+   "month": "2019-07",
+   "train": 15158,
+   "test": 0
+  },
+  {
+   "month": "2019-08",
+   "train": 13211,
+   "test": 0
+  },
+  {
+   "month": "2019-09",
+   "train": 13020,
+   "test": 0
+  },
+  {
+   "month": "2019-10",
+   "train": 13983,
+   "test": 0
+  },
+  {
+   "month": "2019-11",
+   "train": 13037,
+   "test": 0
+  },
+  {
+   "month": "2019-12",
+   "train": 10454,
+   "test": 0
+  },
+  {
+   "month": "2020-01",
+   "train": 15026,
+   "test": 0
+  },
+  {
+   "month": "2020-02",
+   "train": 14701,
+   "test": 0
+  },
+  {
+   "month": "2020-03",
+   "train": 16132,
+   "test": 0
+  },
+  {
+   "month": "2020-04",
+   "train": 12380,
+   "test": 0
+  },
+  {
+   "month": "2020-05",
+   "train": 12908,
+   "test": 0
+  },
+  {
+   "month": "2020-06",
+   "train": 15353,
+   "test": 0
+  },
+  {
+   "month": "2020-07",
+   "train": 0,
+   "test": 15907
+  },
+  {
+   "month": "2020-08",
+   "train": 0,
+   "test": 13921
+  },
+  {
+   "month": "2020-09",
+   "train": 0,
+   "test": 15497
+  },
+  {
+   "month": "2020-10",
+   "train": 0,
+   "test": 15416
+  },
+  {
+   "month": "2020-11",
+   "train": 0,
+   "test": 15466
+  },
+  {
+   "month": "2020-12",
+   "train": 0,
+   "test": 12735
+  }
+ ],
+ "label_top": {
+  "PLANT": [
+   {
+    "class": "0001",
+    "share_pct": 63.91
+   },
+   {
+    "class": "0310",
+    "share_pct": 5.61
+   },
+   {
+    "class": "0700",
+    "share_pct": 5.23
+   },
+   {
+    "class": "2500",
+    "share_pct": 3.82
+   },
+   {
+    "class": "5900",
+    "share_pct": 3.24
+   },
+   {
+    "class": "1500",
+    "share_pct": 2.41
+   },
+   {
+    "class": "4200",
+    "share_pct": 2.08
+   },
+   {
+    "class": "0400",
+    "share_pct": 2.0
+   },
+   {
+    "class": "4600",
+    "share_pct": 2.0
+   },
+   {
+    "class": "1300",
+    "share_pct": 1.84
+   }
+  ],
+  "SHIPPINGPOINT": [
+   {
+    "class": "MUST",
+    "share_pct": 51.01
+   },
+   {
+    "class": "0001",
+    "share_pct": 12.8
+   },
+   {
+    "class": "2502",
+    "share_pct": 3.82
+   },
+   {
+    "class": "0702",
+    "share_pct": 3.79
+   },
+   {
+    "class": "0302",
+    "share_pct": 2.82
+   },
+   {
+    "class": "1502",
+    "share_pct": 2.41
+   },
+   {
+    "class": "5902",
+    "share_pct": 2.19
+   },
+   {
+    "class": "0300",
+    "share_pct": 2.14
+   },
+   {
+    "class": "4200",
+    "share_pct": 1.86
+   },
+   {
+    "class": "0401",
+    "share_pct": 1.76
+   }
+  ],
+  "SHIPPINGCONDITION": [
+   {
+    "class": "99",
+    "share_pct": 28.33
+   },
+   {
+    "class": "98",
+    "share_pct": 21.31
+   },
+   {
+    "class": "01",
+    "share_pct": 13.18
+   },
+   {
+    "class": "95",
+    "share_pct": 12.38
+   },
+   {
+    "class": "96",
+    "share_pct": 8.81
+   },
+   {
+    "class": "05",
+    "share_pct": 4.98
+   },
+   {
+    "class": "94",
+    "share_pct": 3.21
+   },
+   {
+    "class": "13",
+    "share_pct": 2.93
+   },
+   {
+    "class": "97",
+    "share_pct": 1.05
+   },
+   {
+    "class": "18",
+    "share_pct": 1.0
+   }
+  ],
+  "CUSTOMERPAYMENTTERMS": [
+   {
+    "class": "32",
+    "share_pct": 24.33
+   },
+   {
+    "class": "03",
+    "share_pct": 19.45
+   },
+   {
+    "class": "54",
+    "share_pct": 12.22
+   },
+   {
+    "class": "33",
+    "share_pct": 8.73
+   },
+   {
+    "class": "00",
+    "share_pct": 5.52
+   },
+   {
+    "class": "95",
+    "share_pct": 2.99
+   },
+   {
+    "class": "42",
+    "share_pct": 2.44
+   },
+   {
+    "class": "01",
+    "share_pct": 2.3
+   },
+   {
+    "class": "96",
+    "share_pct": 2.17
+   },
+   {
+    "class": "70",
+    "share_pct": 1.65
+   }
+  ]
+ },
+ "imbalance": [
+  {
+   "label": "SALESOFFICE",
+   "classes": 29,
+   "top_class": "0010",
+   "top_class_share_pct": 99.7,
+   "classes_under_100_rows": 14,
+   "unknown_pct": 0.01
+  },
+  {
+   "label": "SALESGROUP",
+   "classes": 542,
+   "top_class": "999",
+   "top_class_share_pct": 4.5,
+   "classes_under_100_rows": 121,
+   "unknown_pct": 0.59
+  },
+  {
+   "label": "CUSTOMERPAYMENTTERMS",
+   "classes": 155,
+   "top_class": "32",
+   "top_class_share_pct": 24.3,
+   "classes_under_100_rows": 49,
+   "unknown_pct": 1.11
+  },
+  {
+   "label": "SHIPPINGCONDITION",
+   "classes": 51,
+   "top_class": "99",
+   "top_class_share_pct": 28.3,
+   "classes_under_100_rows": 21,
+   "unknown_pct": 0.01
+  },
+  {
+   "label": "SHIPPINGPOINT",
+   "classes": 87,
+   "top_class": "MUST",
+   "top_class_share_pct": 51.0,
+   "classes_under_100_rows": 27,
+   "unknown_pct": 0.03
+  },
+  {
+   "label": "PLANT",
+   "classes": 34,
+   "top_class": "0001",
+   "top_class_share_pct": 63.9,
+   "classes_under_100_rows": 3,
+   "unknown_pct": 0.02
+  },
+  {
+   "label": "HEADERINCOTERMSCLASSIFICATION",
+   "classes": 13,
+   "top_class": "DDP",
+   "top_class_share_pct": 64.5,
+   "classes_under_100_rows": 2,
+   "unknown_pct": 0.24
+  },
+  {
+   "label": "ITEMINCOTERMSCLASSIFICATION",
+   "classes": 13,
+   "top_class": "DDP",
+   "top_class_share_pct": 64.5,
+   "classes_under_100_rows": 2,
+   "unknown_pct": 0.24
+  }
+ ],
+ "concentration": {
+  "n_customers": 13155,
+  "points": [
+   {
+    "top_n": 1,
+    "cum_share_pct": 1.3
+   },
+   {
+    "top_n": 3,
+    "cum_share_pct": 3.3
+   },
+   {
+    "top_n": 10,
+    "cum_share_pct": 7.5
+   },
+   {
+    "top_n": 30,
+    "cum_share_pct": 15.4
+   },
+   {
+    "top_n": 100,
+    "cum_share_pct": 31.3
+   },
+   {
+    "top_n": 300,
+    "cum_share_pct": 51.4
+   },
+   {
+    "top_n": 1000,
+    "cum_share_pct": 74.1
+   },
+   {
+    "top_n": 3000,
+    "cum_share_pct": 91.6
+   },
+   {
+    "top_n": 13155,
+    "cum_share_pct": 100.0
+   }
+  ]
+ },
+ "items_per_order": [
+  {
+   "items": "1",
+   "orders": 200171
+  },
+  {
+   "items": "2",
+   "orders": 85557
+  },
+  {
+   "items": "3",
+   "orders": 24469
+  },
+  {
+   "items": "4-5",
+   "orders": 32802
+  },
+  {
+   "items": "6-10",
+   "orders": 31257
+  },
+  {
+   "items": "11-20",
+   "orders": 17927
+  },
+  {
+   "items": "21-50",
+   "orders": 15162
+  },
+  {
+   "items": "51+",
+   "orders": 4621
+  }
+ ],
+ "items_per_order_stats": {
+  "mean": 4.7,
+  "median": 2.0,
+  "max": 525,
+  "orders": 411966
+ },
+ "customer_consistency_pct": {
+  "PLANT": 85.1,
+  "SHIPPINGPOINT": 75.7,
+  "SHIPPINGCONDITION": 64.1,
+  "CUSTOMERPAYMENTTERMS": 92.7
+ },
+ "sizes": {
+  "train_items": 1916685,
+  "test_items": 402855,
+  "train_orders": 411966,
+  "test_orders": 88942
+ },
+ "baselines_test": null
+}
